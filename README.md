@@ -35,8 +35,8 @@ Optional tools:
 1. **Clone the repository:**
 
    ```sh
-   git clone https://github.com/Dereje1/Pinterest-Clone.git
-   cd Pinterest-Clone
+   git clone https://github.com/Dereje1/Pinboard.git
+   cd Pinboard
    ```
 
 2. **Install packages:**
@@ -267,7 +267,7 @@ Normal image upload and pin creation work independently of the AI image-generati
 * [Amazon S3](https://aws.amazon.com/s3/) - Image storage
 * [Amazon CloudFront](https://aws.amazon.com/cloudfront/) - Content delivery and production proxy
 * [OpenAI](https://www.openai.com/) - AI-based image generation
-* [...and more](https://github.com/Dereje1/Pinterest-Clone/blob/master/package.json)
+* [...and more](https://github.com/Dereje1/Pinboard/blob/master/package.json)
 
 ## Authors
 
@@ -275,7 +275,7 @@ Normal image upload and pin creation work independently of the AI image-generati
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## Acknowledgments
 
